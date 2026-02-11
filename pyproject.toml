@@ -1,0 +1,10 @@
+[project]
+name = "deepseek-neo-monitor"
+version = "0.1.0"
+description = "Monitor deepseek-ai HuggingFace activity and notify on new model releases."
+readme = "README.md"
+requires-python = ">=3.13"
+
+[tool.black]
+line-length = 120
+
